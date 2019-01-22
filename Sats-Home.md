@@ -23,12 +23,12 @@ Structures is tasked with fabricating the frame and external structures of the s
 Satellites has two co-leads and four subteam leads. Use the handles below to message them on slack.
 
 ### Co-leads
-Katie Mishra @katie
+Katie Mishra @katie<br/>
 Drew Wadsworth @Drew Wadsworth
 
 ### Subteam Leads
-Software: Natalie Cygan @Natalie Cygan
-Avionics: Shi Tuck @tucks
+Software: Natalie Cygan @Natalie Cygan<br/>
+Avionics: Shi Tuck @tucks<br/>
 Structures and Thrusters: Connor Cremers @Connor Cremers
 
 ## Current Subteam Projects
