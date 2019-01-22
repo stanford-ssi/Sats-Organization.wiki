@@ -5,7 +5,7 @@ For those looking to join, this is a good resource to read. Join ssi-teams on sl
 Navigate this page:
 * [About](https://github.com/stanford-ssi/Sats-Organization/wiki/Sats-Home#about)
 * [Leadership](https://github.com/stanford-ssi/Sats-Organization/wiki/Sats-Home#leadership)
-* [Current Subteam Projects](https://github.com/stanford-ssi/Sats-Organization/wiki/Sats-Home#current_subteam_projects)
+* [Current Subteam Projects](https://github.com/stanford-ssi/Sats-Organization/wiki/Sats-Home#current-subteam-projects)
 
 ## About
 We are a group of 15-20 students working on a deep space cubesat with autonomous navigation capabilities. Find the current sats roster [here](https://docs.google.com/spreadsheets/d/10pNvUiJhFHKv67hVlN4dQsesDVeAVebQ8tDubMzrNJc/edit?usp=sharing) and add yourself [here](https://docs.google.com/forms/d/e/1FAIpQLSdBbIXAAzZyaE_BDW2gX6W896uQx1N8r3upN3zItLRRLtzokA/viewform). Current satellites and probes determine their position using radio communication with Earth. The satellite we are developing will be able to determine its position and move beyond Earth orbit without any communication with Earth. The Satellites team is composed of four subteams, which are working on different parts of the satellite:
