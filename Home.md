@@ -20,7 +20,10 @@ The software subteam is developing both the algorithm that finds the satellite's
 Structures is tasked with fabricating the frame and external structures of the satellite, along with the reaction wheels and control algorithms for our reaction control system. A reaction wheel is a wheel on a satellite with large rotational inertia that can be spun up (accelerated) or spun down (decelerated) in order to cause the satellite to rotate or stop rotating according to conservation of angular momentum. A cool example of this on Earth can be found [here](https://www.youtube.com/watch?v=n_6p-1J551Y). Structures is working on a three-axis reaction wheel system that will allow the satellite to rotate in any direction. The fabrication and testing of the wheels entails lot of CAD and 3D printing. This is an ideal project for mechanical engineers. Our control algorithms for the wheels are based on [proportional derivative (PD)](https://en.wikipedia.org/wiki/PID_controller) controls. This type of project is perfect for those interested in AeroAstro and controls. The thrusters subteam is also working on mechanical systems for one wheel, one axis through four wheel, three axis reaction wheel testing.
 
 ### Thrusters
-![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
+Cold Gas Thruster          |  Plasma Thruster
+:-------------------------:|:-------------------------:
+![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)  |  ![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
+
 
 
 ## Leadership
@@ -39,4 +42,3 @@ Structures and Thrusters: Connor Cremers @Connor Cremers
 * [[Systems]]
 * [[Thrusters Current Work]]
 * [[Reaction Wheel Research and Current Work]]
-
