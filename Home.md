@@ -22,8 +22,9 @@ Structures is tasked with fabricating the frame and external structures of the s
 ### Thrusters
 Cold Gas Thruster          |  Plasma Thruster
 :-------------------------:|:-------------------------:
-![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)  |  ![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
+![Cold Gas Thruster](https://i.imgur.com/mfJ3kZG.png)  |  ![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
 
+ 
 
 
 ## Leadership
