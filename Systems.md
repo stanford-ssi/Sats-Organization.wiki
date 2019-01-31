@@ -1,7 +1,7 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
 
-### 29 Jan 19 - Winter Quarter Week 3
+### 29 Jan 19 - Winter Quarter Week 4
 * Avionics
 Temperature sensors
 IMU finished PCB
@@ -10,11 +10,19 @@ Make smaller, better documentation
 Grad student on radio project
 Talk to solar car about solar panels 
 * Software
- 
+Progress on building startracker 
+Tackle database issue (resurrected Grant)
+Writing testing software
+D'Amico's lab 
+Progress on sims and assigning tasks
 * Thrusters
- 
+ Need to order a smaller valve 
+Drive to San Jose to get mechanism 
+3D printing nozzle (CAD threads in vs. do in es3 after printing) 
+Connor wrote a proposal for the vacuum chamber 
 * Structures
-
+Oscillated around a point briefly, need to debug arduino 
+Bluetooth is connected, but can't communicate yet 
 
 ### 23 Jan 18 Meeting - Winter Quarter Week 3
 * Software update
