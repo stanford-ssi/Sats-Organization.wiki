@@ -1,19 +1,19 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
 
-###29 Jan 19 - Winter Quarter Week 3
-*Avionics
+### 29 Jan 19 - Winter Quarter Week 3
+* Avionics
 Temperature sensors
 IMU finished PCB
 Image sensors 
 Make smaller, better documentation 
 Grad student on radio project
-
-*Software
+Talk to solar car about solar panels 
+* Software
  
-*Thrusters
+* Thrusters
  
-*Structures
+* Structures
 
 
 ### 23 Jan 18 Meeting - Winter Quarter Week 3
