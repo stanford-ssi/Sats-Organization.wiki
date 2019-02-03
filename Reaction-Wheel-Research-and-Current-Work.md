@@ -16,7 +16,7 @@ Different types of attitude control, tradeoffs, pros/cons
 Below is a transcription of the whiteboard notes taken during this meeting, in which the reaction wheel team outlined the major items that would need to be done by the 3/3/19 design review.
 
 ## Project Planning:
-We will focus on this aspect during our 2/4 meeting. 
+We will focus on this during our 2/4 meeting. 
 
 1. **System Requirements:** 
 > Longevity. How long will the mission last? If simulating deep space, determine how long components will have to function
