@@ -55,8 +55,7 @@ Figuring out components for a single axis system. Goal: Smaller, lighter, cleane
 Figure out electrical components for the single axis system. Will talk to Extreme Mobility team about motor controllers, computer choice.
 
 Connor will:
-1. Pick the Controller
-> Ideally something small, like an Arduino Nano
+1. Pick the Controller. Ideally something small, like an Arduino Nano
 2. Pick the Motor Controller
 3. Pick the Battery
 
