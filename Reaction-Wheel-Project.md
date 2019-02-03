@@ -1,7 +1,7 @@
 # Overview
 
 
-* [Meeting Notes]([Meeting Notes])
+* [[[Meeting Notes]]
 
 # Reaction Wheel Project References and Interesting Materials
 ## Reaction Wheel references:
