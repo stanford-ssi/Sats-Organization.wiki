@@ -31,7 +31,7 @@ We will focus on this during our 2/4 meeting.
 
 ## Testing Rig:
 We need some way of testing 3 axis motion without external torques. Ian and Rekha will take on this challenge.
-Current Ideas:
+Some ideas we discussed:
 
 1. Neutral buoyancy. Put the satellite in a hamster ball underwater. Problems: Friction between the surface of the ball and the water, difficult to make neutrally buoyant, water + electronics not good. Alternate idea: hamster ball that floats on water. Problem: still has friction, still water + electronics no good.
 2. Gyro system. Concentric rings that pivot around each other. Problems: Gimbal lock. Alternate idea: actively moved 4th ring that is kept at 90 degrees from the 3rd ring. Problems: Complicated actuation, controls. A lot of work.
