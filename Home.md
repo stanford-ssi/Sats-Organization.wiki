@@ -42,4 +42,4 @@ Structures and Thrusters: Connor Cremers @Connor Cremers
 ## Current Subteam Projects
 * [[Systems]]
 * [[Thrusters Current Work]]
-* [[Reaction Wheel Research and Current Work]]
+* [[Reaction Wheel Project]]
