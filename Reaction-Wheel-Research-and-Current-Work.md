@@ -15,7 +15,7 @@ Different types of attitude control, tradeoffs, pros/cons
 # Meeting: 2nd February, 2019: Plan until March 3 Design Review
 Below is a transcription of the whiteboard notes taken during this meeting, in which the reaction wheel team outlined the major items that would need to be done by the 3/3/19 design review.
 
-## * Project Planning:
+## Project Planning:
 We will focus on this aspect during our 2/4 meeting. 
 
 1. **System Requirements:** 
@@ -29,7 +29,7 @@ We will focus on this aspect during our 2/4 meeting.
 > What will the timeline for these prototypes look like?
 
 
-##* Testing Rig:
+## Testing Rig:
 We need some way of testing 3 axis motion without external torques. Ian and Rekha will take on this challenge.
 Current Ideas:
 
@@ -38,11 +38,11 @@ Current Ideas:
 3. Spherical air bearing. Make a concave spherical pedestal with small perforations in it, blowing air out (like an air hockey table). Put the satellite in a sphere and it can spin freely. Problem: Difficult to make a big ideal sphere. Alternate idea: Mount the satellite on top of a small metal sphere. Problem: only allows partial motion on two of the axes.
 
 
-##* Mechanical Design:
+## Mechanical Design:
 Figuring out components for a single axis system. Goal: Smaller, lighter, cleaner design that can be a test platform for controls testing. Connor will head this effort.
 
 1. **Motor Choice**:
-> What motors are we going to use. Look at current draw, bearing life, etc. Ideally, the reaction wheel would not need to be spinning, or would be spinning very slowly. However, this is difficult to control, and outrunners behave non-linearly at very slow speeds.
+> What motors are we going to use. Look at the current draw, bearing life, etc. Ideally, the reaction wheel would not need to be spinning or would be spinning very slowly. However, this is difficult to control, and outrunners behave non-linearly at very slow speeds.
 2. **Wheel Design**:
 > Ideally get something lathed out. Will depend on motor choice, torque requirements, and weight requirements. Need to consider how multiple motors and wheels can be packaged in future multi-axis designs.
 3. **Electronics Mounts**
@@ -51,7 +51,7 @@ Figuring out components for a single axis system. Goal: Smaller, lighter, cleane
 > Figure out how to best hang the system from string. It is annoying to have the string always attached to the rest of the system, especially when carrying it around. Ideally, design something that will allow the string to be easily removed and put on. 
 
 
-##* Hardware
+## Hardware
 Figure out electrical components for the single axis system. Will talk to Extreme Mobility team about motor controllers, computer choice.
 
 Connor will:
@@ -66,7 +66,7 @@ Roman will:
 3. We may need a sensor to get feedback on wheel speed. Look into hall effect sensors, encoders.
 
 
-##* Simulation
+## Simulation
 Make a simulation of the satellite and reaction wheel system that will allow the team to test control algorithms. Tunde will lead this effort.
 
 1. Talk to Sats CS Sims people about what they have, if/how they can help
@@ -74,5 +74,5 @@ Make a simulation of the satellite and reaction wheel system that will allow the
 3. Begin work on a 3-axis system simulation
 
 
-##* Controls
+## Controls
 Write and test the algorithm that will control a single axis system. Roman and Takao will work on this.
