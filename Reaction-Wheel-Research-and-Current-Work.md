@@ -1,4 +1,4 @@
-# Reaction Wheel Overview
+# Reaction Wheel References
 Different types of attitude control, tradeoffs, pros/cons
 ## Reaction Wheel references:
 * [Reaction Wheels vs. Control Moment Gyroscopes](https://space.stackexchange.com/questions/10622/how-powerful-are-reaction-control-wheels)
@@ -11,6 +11,8 @@ Different types of attitude control, tradeoffs, pros/cons
 ## Code references:
 * [I2Clib: Library for MPU6050 chip with gyros and accelerometers](https://github.com/jrowberg/i2cdevlib/tree/master/Arduino/MPU6050)
 
+
+***
 
 # Meeting: 2nd February, 2019: Plan until March 3 Design Review
 Below is a transcription of the whiteboard notes taken during this meeting, in which the reaction wheel team outlined the major items that would need to be done by the 3/3/19 design review.
