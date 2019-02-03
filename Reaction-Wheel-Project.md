@@ -13,6 +13,9 @@
 
 ***
 
+## Prototype 1:
+[[https://github.com/stanford-ssi/Sats-Organization/blob/master/images/reaction-wheel-images/IMG_0996.jpg]]
+
 # Meeting: 2nd February, 2019: Plan until March 3 Design Review
 Below is a transcription of the whiteboard notes taken during this meeting, in which the reaction wheel team outlined the major items that would need to be done by the 3/3/19 design review.
 
