@@ -15,7 +15,7 @@ Different types of attitude control, tradeoffs, pros/cons
 # Meeting: 2nd February, 2019: Plan until March 3 Design Review
 Below is a transcription of the whiteboard notes taken during this meeting, in which the reaction wheel team outlined the major items that would need to be done by the 3/3/19 design review.
 
-##* Project Planning:
+## * Project Planning:
 We will focus on this aspect during our 2/4 meeting. 
 
 1. **System Requirements:** 
