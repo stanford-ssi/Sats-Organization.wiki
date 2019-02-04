@@ -20,7 +20,7 @@
 
 
 ***
-# Prototypes:
+# Prototypes
 ## Prototype 1:
 [[https://github.com/stanford-ssi/Sats-Organization/blob/master/images/reaction-wheel-images/IMG_0996.jpg]]
 
