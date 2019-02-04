@@ -6,6 +6,8 @@
 * [Prototypes](#prototypes)
 * [Meeting Notes](#meeting-notes)
 
+***
+
 # Reaction Wheel Project References and Interesting Reads
 ### Reaction Wheel references:
 * [Reaction Wheels vs. Control Moment Gyroscopes](https://space.stackexchange.com/questions/10622/how-powerful-are-reaction-control-wheels)
