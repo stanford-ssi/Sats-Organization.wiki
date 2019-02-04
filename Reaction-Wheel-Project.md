@@ -1,9 +1,12 @@
 # Overview
 
 
+
+* [Reaction Wheel Project References and Interesting Reads](#Reaction Wheel Project References and Interesting Reads)
+* [Prototypes][#Prototypes]
 * [Meeting Notes](#Meeting Notes)
 
-# Reaction Wheel Project References and Interesting Materials
+# Reaction Wheel Project References and Interesting Reads
 ## Reaction Wheel references:
 * [Reaction Wheels vs. Control Moment Gyroscopes](https://space.stackexchange.com/questions/10622/how-powerful-are-reaction-control-wheels)
 * [Why Reaction Wheels Fail So Frequently](https://space.stackexchange.com/questions/1314/why-do-reaction-wheels-fail-so-frequently)
@@ -17,7 +20,7 @@
 
 
 ***
-
+# Prototypes:
 ## Prototype 1:
 [[https://github.com/stanford-ssi/Sats-Organization/blob/master/images/reaction-wheel-images/IMG_0996.jpg]]
 
