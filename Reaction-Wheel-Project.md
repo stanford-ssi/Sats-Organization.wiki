@@ -2,9 +2,9 @@
 
 
 
-* [Reaction Wheel Project References and Interesting Reads](#Reaction Wheel Project References and Interesting Reads)
-* [Prototypes][#Prototypes]
-* [Meeting Notes](#Meeting Notes)
+* [Reaction Wheel Project References and Interesting Reads](#reaction-wheel-project-references-and-interesting-reads)
+* [Prototypes][#prototypes]
+* [Meeting Notes](#meeting-notes)
 
 # Reaction Wheel Project References and Interesting Reads
 ## Reaction Wheel references:
