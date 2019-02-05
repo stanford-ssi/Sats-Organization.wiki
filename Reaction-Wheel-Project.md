@@ -34,7 +34,7 @@ Below is a transcription of the whiteboard notes taken during this meeting, in w
 We will focus on this during our 2/4 meeting. 
 
 1. **System Requirements:** 
-> Longevity. How long will the mission last? If simulating deep space, determine how long components will have to function
+> Longevity. How long will the mission last? If simulating deep space, determine how long components will have to function.
 > Rotation rate. How quickly do we need to spin the satellite? This will determine aspects of the control system, motor choice, the torque needed, etc.
 > Current draw. Will determine power requirements
 > Weight. Get a ballpark figure. This will depend on whether the sat is 3U or 1U
