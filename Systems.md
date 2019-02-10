@@ -1,6 +1,22 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
 
+### 5 Feb 19 - Winter Quarter Week 5
+#### Zach Manchester
+Recommendation: change project to do orbit determination via earth imaging 
+Applications:
+- down linking accurate, non-cloud images (bc expensive to down link and not much time)
+- GPS-independent navigation (for if GPS cuts out, defense applications) 
+Electronics:
+- Battery
+- Jetson board 
+Software:
+- Cloud cover neural net
+Reaction wheels:
+- Hard to build 
+- Have to be well-balanced 
+- use torque coils instead 
+
 ### 29 Jan 19 - Winter Quarter Week 4
 #### Avionics
 * Temperature sensors
