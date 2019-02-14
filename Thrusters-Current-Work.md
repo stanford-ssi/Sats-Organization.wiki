@@ -7,12 +7,12 @@
 ## Purchased Valve
 * [Parker 24V DC 1/32 in diameter](https://www.ebay.com/itm/Parker-71216SN1BL00N0L111C2-Solenoid-Valve-24VDC-10W-2500psi-Nylon-Seal-1-8-NPT/311978945812?hash=item48a364ed14:rk:4:pf:0)
 
-## Paintball Tank Adapter
+# Paintball Tank Adapter
 * [Adapter with hose](https://www.amazon.com/Maddog-Heavy-Duty-Paintball-Remote/dp/B01D98NOVG/ref=sr_1_29_sspa?s=sporting-goods&ie=UTF8&qid=1549336212&sr=1-29-spons&keywords=asa+adapter&psc=1)
 
-## Brass Plug for Nozzle
+# Brass Plug for Nozzle
 * [Cored plug](https://www.amazon.com/EDGE-INDUSTRIAL-Brass-CORED-Water/dp/B07D3HFP96/ref=sr_1_37?ie=UTF8&qid=1549337929&sr=8-37&keywords=1%2F8+npt+plug)
 * [Uncored Plug](https://www.amazon.com/dp/B00JQ2Q5OS/ref=twister_B00JXCPJ1Q?_encoding=UTF8&psc=1)
 
-### Current State of Parts
+# Current State of Parts
 [[https://github.com/stanford-ssi/Sats-Organization/blob/master/images/IMG_4553.jpg]]
