@@ -13,3 +13,6 @@
 ## Brass Plug for Nozzle
 * [Cored plug](https://www.amazon.com/EDGE-INDUSTRIAL-Brass-CORED-Water/dp/B07D3HFP96/ref=sr_1_37?ie=UTF8&qid=1549337929&sr=8-37&keywords=1%2F8+npt+plug)
 * [Uncored Plug](https://www.amazon.com/dp/B00JQ2Q5OS/ref=twister_B00JXCPJ1Q?_encoding=UTF8&psc=1)
+
+### Current State of Parts
+[[]]
