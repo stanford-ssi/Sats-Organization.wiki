@@ -15,4 +15,4 @@
 * [Uncored Plug](https://www.amazon.com/dp/B00JQ2Q5OS/ref=twister_B00JXCPJ1Q?_encoding=UTF8&psc=1)
 
 ### Current State of Parts
-[[]]
+[[https://github.com/stanford-ssi/Sats-Organization/blob/master/images/IMG_4553.jpg]]
