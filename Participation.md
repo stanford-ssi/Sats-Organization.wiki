@@ -5,7 +5,7 @@ Members' attendance will be recorded. All team members are expected to notify th
 All hands meetings will occur every three weeks before Satsurday and will be 30 minutes long. Due to their short length, members are expected to be on time. Due to the nature of all hands meetings, all satellites members are expected to attend. If you cannot attend, it is expected that you notify the satellites co leads prior to the meeting. Members who do not show up to all hands meetings and who do not contact the co leads will be contacted regarding their continued role in the team.
 
 ## Profiles
-Each satellites member has a profile that satellites will keep as reference. Included in this profile: <br>
+Each satellites member has a profile that satellites will keep as reference. Included in this profile:
 * Name
 * Class year at Stanford
 * Roles on team
