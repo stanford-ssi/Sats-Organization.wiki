@@ -1,3 +1,16 @@
+Satellites has two co-leads and four subteam leads. Use the handles below to message them on slack.
+
+### Co-leads
+Katie Mishra @katie<br/>
+Drew Wadsworth @Drew Wadsworth
+
+### Subteam Leads
+Software: Natalie Cygan @Natalie Cygan
+Avionics: Shi Tuck @tucks
+Structures:
+Thrusters: Connor Cremers @Connor Cremers
+Simulations: 
+
 # Subteam Lead Responsibilities
 
 Congrats on becoming a new sats subteam lead, or having done a great job being an existing subteam lead! Below the expectations of your role are outlined. 
