@@ -31,6 +31,6 @@ Congrats on becoming a new sats subteam lead, or having done a great job being a
 
 5. Dedicate ½ hour per week to updating the wiki for your subteam. Document both technical and soft aspects. This includes overall goals for your subteam as well as technical steps you took to achieve those milestones (Ex. parts used, explanation of code, etc.) 
 
-6. Organize 1 bonding event/quarter for your subteam
+6. Organize a bonding event/quarter for your subteam
 
 7. Communicate any concerns about overall sats team with co-leads 
