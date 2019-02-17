@@ -24,20 +24,7 @@ Cold Gas Thruster          |  Plasma Thruster
 :-------------------------:|:-------------------------:
 ![Cold Gas Thruster](https://i.imgur.com/mfJ3kZG.png)  |  ![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
 
- 
 
-
-## Leadership
-Satellites has two co-leads and four subteam leads. Use the handles below to message them on slack.
-
-### Co-leads
-Katie Mishra @katie<br/>
-Drew Wadsworth @Drew Wadsworth
-
-### Subteam Leads
-Software: Natalie Cygan @Natalie Cygan<br/>
-Avionics: Shi Tuck @tucks<br/>
-Structures and Thrusters: Connor Cremers @Connor Cremers
 
 ## Current Subteam Projects
 * [[Systems]]
