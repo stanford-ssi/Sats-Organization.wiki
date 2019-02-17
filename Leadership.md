@@ -22,12 +22,12 @@ Congrats on becoming a new sats subteam lead, or having done a great job being a
 2. Hold an hour-long meeting each week for your subteam 
 
 3. Retain members for your subteam
-* Assign and keep track of people’s projects
-* Follow up with members if they start not attending meetings
+** Assign and keep track of people’s projects
+** Follow up with members if they start not attending meetings
 
 4. Hit deadlines for overall sats projects
-* Clearly communicate deadlines with your team
-* Stay on track with deadlines set by Systems 
+** Clearly communicate deadlines with your team
+** Stay on track with deadlines set by Systems 
 
 5. Dedicate ½ hour per week to updating the wiki for your subteam. Document both technical and soft aspects. This includes overall goals for your subteam as well as technical steps you took to achieve those milestones (Ex. parts used, explanation of code, etc.) 
 
