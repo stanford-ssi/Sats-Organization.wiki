@@ -1,4 +1,4 @@
-# SSI Satellites: Subteam Lead Responsibilities
+# Subteam Lead Responsibilities
 
 Congrats on becoming a new sats subteam lead, or having done a great job being an existing subteam lead! Below the expectations of your role are outlined. 
 
