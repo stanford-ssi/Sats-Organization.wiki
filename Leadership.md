@@ -5,10 +5,10 @@ Katie Mishra @katie<br/>
 Drew Wadsworth @Drew Wadsworth
 
 ### Subteam Leads
-Software: Natalie Cygan @Natalie Cygan
-Avionics: Shi Tuck @tucks
-Structures:
-Thrusters: Connor Cremers @Connor Cremers
+Software: Natalie Cygan @Natalie Cygan</br>
+Avionics: Shi Tuck @tucks</br>
+Structures:</br>
+Thrusters: Connor Cremers @Connor Cremers</br>
 Simulations: 
 
 # Subteam Lead Responsibilities
