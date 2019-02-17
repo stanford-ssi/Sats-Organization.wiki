@@ -7,9 +7,9 @@ Drew Wadsworth @Drew Wadsworth
 ### Subteam Leads
 Software: Natalie Cygan @Natalie Cygan<br/>
 Avionics: Shi Tuck @tucks<br/>
-Structures:<br/>
+Structures: TODO DECIDE<br/>
 Thrusters: Connor Cremers @Connor Cremers<br/>
-Simulations: 
+Simulations: TODO DECIDE
 
 # Subteam Lead Responsibilities
 
