@@ -1,6 +1,11 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
 
+### 20 Feb 20 - Winter Quarter Week 7
+#### Software
+- Deliverables: demo star tracker, attitude determination 
+- Plans: 
+
 ### 5 Feb 19 - Winter Quarter Week 5
 #### Zach Manchester
 Recommendation: change project to do orbit determination via earth imaging 
