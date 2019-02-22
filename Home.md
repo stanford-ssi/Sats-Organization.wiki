@@ -8,7 +8,13 @@ Navigate this page:
 * [Current Subteam Projects](#current-subteam-projects)
 
 ## About
-We are a group of 15-20 students working on a deep space cubesat with autonomous navigation capabilities. Find the current sats roster [here](https://docs.google.com/spreadsheets/d/10pNvUiJhFHKv67hVlN4dQsesDVeAVebQ8tDubMzrNJc/edit?usp=sharing) and add yourself [here](https://docs.google.com/forms/d/e/1FAIpQLSdBbIXAAzZyaE_BDW2gX6W896uQx1N8r3upN3zItLRRLtzokA/viewform). Current satellites and probes determine their position using radio communication with Earth. The satellite we are developing will be able to determine its position and move beyond Earth orbit without any communication with Earth. The Satellites team is composed of four subteams, which are working on different parts of the satellite:
+We are a group of 15-20 students working on two satellites projects - QuickSat and LongSat. Find the current sats roster [here](https://docs.google.com/spreadsheets/d/10pNvUiJhFHKv67hVlN4dQsesDVeAVebQ8tDubMzrNJc/edit?usp=sharing) and add yourself [here](https://docs.google.com/forms/d/e/1FAIpQLSdBbIXAAzZyaE_BDW2gX6W896uQx1N8r3upN3zItLRRLtzokA/viewform). 
+
+## QuickSat
+With QuickSat, we aim to do GPS-denied orbit and location determination. Our on-board camera will constantly take images of the Earth and, after filtering out useless images such as cloud-cover and open ocean, determine orbit. 
+
+## LongSat
+We are in the process of determining our mission for LongSat, but plan to focus on a project in deep space. This project will also host a custom-designed thruster and use simulation software to test its feasibility. 
 
 ### Software
 The software subteam is developing both the algorithm that finds the satellite's position and simulations required to test the algorithm before flight. To actually determine its position, the satellite will take photos of asteroids in the astroid belt and compare them to a database of asteroids compiled by NASA. This is similar to celestial navigation technology, but the relative proximity of asteroids allows the satellite to find its position rather than just its orientation. Once this project has been largely developed, we will use the simulations we develop to test the ability of the algorithm to compare data from our cameras to the NASA database and correctly find its position in space.
@@ -24,7 +30,8 @@ Cold Gas Thruster          |  Plasma Thruster
 :-------------------------:|:-------------------------:
 ![Cold Gas Thruster](https://i.imgur.com/mfJ3kZG.png)  |  ![Stanford Hall Thruster](https://web.stanford.edu/group/pdl/Pictures/Projects/z70.jpg)
 
-
+### Simulations
+We are building an entity-component-system game engine to simulate whether our algorithms and designs will actually work in space. 
 
 ## Current Subteam Projects
 * [[Systems]]
