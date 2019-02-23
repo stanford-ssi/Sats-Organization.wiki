@@ -1,6 +1,30 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
 
+## Quick Sat Timeline
+**Winter Week 10**
+- Structures: initial CAD design 
+- Structures: find material that would work for solar panels 
+- Software: finish an initial batch of labeling, finish image stitching, start cloud segmentation 
+**Spring Week 2**
+- Structures/Avionics: look into solar panel design
+- Structures/Avionics: have met with solar car 
+- Software: talk w/faculty about computer vision
+**Spring Week 4**
+- Structures: detailed plans to build solar panels
+**Spring Week 6**
+- Structures: have ordered all parts for solar panels + cubesat box
+**Spring Week 8**
+- Structures: assemble things! 
+**Spring Week 10**
+- Structures: have started testing
+**End of June **
+- Structures: iterating on tested design 
+**End of July**
+- Structures: more mature design than before 
+**End of August**
+- apply for the NASA ride 
+
 ### 20 Feb 20 - Winter Quarter Week 7
 #### Software
 - Deliverables: demo star tracker, attitude determination 
