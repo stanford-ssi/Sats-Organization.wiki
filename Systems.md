@@ -25,6 +25,32 @@
 **End of August**
 - apply for the NASA ride 
 
+### All Hands Winter Week 8
+#### Software
+- researching how to approach orbit determination 
+- classifying images taken to determine if interesting 
+- working on labeling images 
+- showing work on startracker at design review 
+#### Avionics 
+- new revision of IMU board
+- work on temperature sensors
+- looking into solar cell research (gallium arsenic) 
+- written up notes about radio 
+- talk to solar car 
+- working on new chip 
+#### Structures
+- fold out solar panels 
+- deployment via sublimation? 
+- build a frame
+- work on reaction wheel to control the attitude of a satellite 
+#### Thrusters
+- have pressurized system that can be hooked up to valve, will hook all up together soon
+- printing for nozzle 
+- looking into electric propulsion 
+- delta v numbers for design review 
+#### Announcements
+- Team Dinners: friday or saturday nights 
+- Social event coming up 
 ### 20 Feb 20 - Winter Quarter Week 7
 #### Software
 - Deliverables: demo star tracker, attitude determination 
