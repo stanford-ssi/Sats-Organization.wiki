@@ -1,6 +1,6 @@
 # Systems Engineering and Sats Management
 ## Design Review is at the end of the quarter!
-
+* [Link to DR Outline](https://docs.google.com/document/d/1Dbv3c1wlegMgZ-vJah0iFHzSWQ8TfHmo-1tjiBZx0Hc/edit?usp=sharing)
 ## Quick Sat Timeline
 **Winter Week 10**
 - Structures: initial CAD design 
