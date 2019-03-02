@@ -3,8 +3,8 @@
 * [Link to DR Outline](https://docs.google.com/document/d/1Dbv3c1wlegMgZ-vJah0iFHzSWQ8TfHmo-1tjiBZx0Hc/edit?usp=sharing)
 ## Quick Sat Timeline
 **Winter Week 10**
-- Structures: initial CAD design 
-- Structures: find material that would work for solar panels 
+- Structures: initial CAD for test frame 
+- Avionics: find material that would work for solar panels 
 - Software: finish an initial batch of labeling, finish image stitching, start cloud segmentation 
 **Spring Week 2**
 - Structures/Avionics: look into solar panel design
@@ -21,9 +21,10 @@
 **End of June **
 - Structures: iterating on tested design 
 **End of July**
-- Structures: more mature design than before 
+- Structures: Full assembly with all structures components for testing
 **End of August**
-- apply for the NASA ride 
+- apply for the NASA ride
+
 
 ### All Hands Winter Week 8
 #### Software
