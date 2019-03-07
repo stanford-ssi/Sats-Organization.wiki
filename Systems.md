@@ -1,4 +1,12 @@
-# Systems Engineering and Sats Management
+# Systems Engineering
+
+
+## Systems Engineering Resources
+
+[NASA: Cubesats 101](https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf)
+
+
+
 ## Design Review is at the end of the quarter!
 * [Link to DR Outline](https://docs.google.com/document/d/1Dbv3c1wlegMgZ-vJah0iFHzSWQ8TfHmo-1tjiBZx0Hc/edit?usp=sharing)
 ## Quick Sat Timeline
