@@ -4,8 +4,7 @@
 ## Systems Engineering Resources
 
 * [NASA: Cubesats 101](https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf)
-[A Systems-Engineering Assessment of Multiple CubeSat Build Approaches] 
-* (http://ssl.mit.edu/files/website/theses/SM-2016-DeckerZachary%20.pdf)
+* [A Systems-Engineering Assessment of Multiple CubeSat Build Approaches](http://ssl.mit.edu/files/website/theses/SM-2016-DeckerZachary%20.pdf)
 
 
 
