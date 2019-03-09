@@ -15,3 +15,5 @@ Each satellites member has a profile that satellites will keep as reference. Thi
 * Quarter Joined SSI
 * Previous projects contributed to on SSI
 * Current SSI projects
+
+[Link to Member Profile Instructions](https://docs.google.com/document/d/1Xx28-a5nIVt7AxzHAZ9sKrC7BJypE-Q3qEoAwey_EVU/edit?usp=sharing)
