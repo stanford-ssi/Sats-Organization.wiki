@@ -25,12 +25,8 @@ The software subteam is developing both the algorithm that finds the satellite's
 ### Structures
 Structures is tasked with fabricating the frame and external structures of the satellite, along with the reaction wheels and control algorithms for our reaction control system. A reaction wheel is a wheel on a satellite with large rotational inertia that can be spun up (accelerated) or spun down (decelerated) in order to cause the satellite to rotate or stop rotating according to conservation of angular momentum. A cool example of this on Earth can be found [here](https://www.youtube.com/watch?v=n_6p-1J551Y). Structures is working on a three-axis reaction wheel system that will allow the satellite to rotate in any direction. The fabrication and testing of the wheels entails lot of CAD and 3D printing. This is an ideal project for mechanical engineers. Our control algorithms for the wheels are based on [proportional derivative (PD)](https://en.wikipedia.org/wiki/PID_controller) controls. This type of project is perfect for those interested in AeroAstro and controls. The thrusters subteam is also working on mechanical systems for one wheel, one axis through four wheel, three axis reaction wheel testing.
 
-For useful links, visit:
-Cubesat mechanical requirements
-https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf
-
-NASA's cubesat 101 guide
-https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf
+For useful links, visit our team drive:
+https://drive.google.com/open?id=0B25FvrbjZ1E-ekFPRTRnR2Nzbms
 
 ### Thrusters
 Cold Gas Thruster          |  Plasma Thruster
