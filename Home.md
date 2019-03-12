@@ -28,6 +28,7 @@ Structures is tasked with fabricating the frame and external structures of the s
 For useful links, visit:
 Cubesat mechanical requirements
 https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf
+
 NASA's cubesat 101 guide
 https://www.nasa.gov/sites/default/files/atoms/files/nasa_csli_cubesat_101_508.pdf
 
